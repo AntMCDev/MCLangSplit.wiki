@@ -1,6 +1,9 @@
 # Information
 The mod supports Cloth Config (Fabric and Forge) and Modmenu (on Fabric) - which you can use to update these settings on-the-fly and have them dynamically reload the secondary language.
 
+## Hotkey
+By default, the "R" key will cycle though the 3 language modes, so you don't need to update the config manually to quickly switch language.
+
 ## Configuration JSON
 ```json
 {
