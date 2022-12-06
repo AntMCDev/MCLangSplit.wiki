@@ -1,0 +1,19 @@
+# Information
+The mod supports Cloth Config (Fabric and Forge) and Modmenu (on Fabric) - which you can use to update these settings on-the-fly and have them dynamically reload the secondary language.
+
+## Configuration JSON
+```json
+{
+    "language": "ja_jp",
+    "ignoreKeys": ["menu.*"],
+    "includeKeys": ["menu.singleplayer"],
+    "ignoreTooltips": false,
+    "mode": "BOTH"
+}
+```
+
+- "language" - Must be a valid locale code that is supported by minecraft.
+- "ignoreKeys" - An array a keys to match against (accepts a trailing * wildcard)
+- "includeKeys" - An array a keys to match against (accepts a trailing * wildcard) - this overrides exclusions
+- "ignoreTooltips" [true / false] - This is used to determine if tooltips should show dual languages
+- "mode" - This is a toggle between the 3 language modes (original, alternate, both)
