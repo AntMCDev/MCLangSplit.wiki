@@ -1,3 +1,6 @@
+#Installation
+Just place the mod JAR in the mods subdirectory in your Minecraft directory
+
 # Information
 The mod supports Cloth Config (Fabric and Forge) and Modmenu (on Fabric) - which you can use to update these settings on-the-fly and have them dynamically reload the secondary language.
 
