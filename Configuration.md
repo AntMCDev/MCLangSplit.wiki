@@ -5,6 +5,8 @@ The mod supports Cloth Config (Fabric and Forge) and Modmenu (on Fabric) - which
 By default, the "R" key will cycle though the 3 language modes, so you don't need to update the config manually to quickly switch language.
 
 ## Configuration JSON
+As with most mods, the configuration can be found in the config subdirectory in your Minecraft directory - under the name mclangsplit.json
+
 ```json
 {
     "language": "ja_jp",
@@ -20,3 +22,6 @@ By default, the "R" key will cycle though the 3 language modes, so you don't nee
 - "includeKeys" - An array a keys to match against (accepts a trailing * wildcard) - this overrides exclusions
 - "ignoreTooltips" [true / false] - This is used to determine if tooltips should show dual languages
 - "mode" - This is a toggle between the 3 language modes (original, alternate, both)
+
+## Finding Language Codes
+Minecraft language codes are documented at: [https://minecraft.fandom.com/wiki/Language](https://minecraft.fandom.com/wiki/Language) - under the "in-game" column
