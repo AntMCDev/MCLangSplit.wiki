@@ -1,4 +1,4 @@
-#Installation
+# Installation
 Just place the mod JAR in the mods subdirectory in your Minecraft directory
 
 # Information
